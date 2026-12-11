@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.erasedsin.pechincha",
+        "sha256_cert_fingerprints": ["9B:3C:39:CA:10:C3:BA:34:B5:8D:83:54:83:6D:AC:C9:F1:79:50:1E:10:83:19:5B:9C:1C:92:19:43:9D:CA:D1"]
+      }
+    }]
